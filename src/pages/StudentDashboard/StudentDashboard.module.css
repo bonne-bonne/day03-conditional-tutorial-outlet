@@ -1,0 +1,11 @@
+.btn > button {
+    background-color: deepskyblue;
+    /* background-color: deeppink; */
+    color: white;
+    font-weight: 700;
+}
+
+.active > button {
+    background-color: skyblue;
+    color: grey;
+}
